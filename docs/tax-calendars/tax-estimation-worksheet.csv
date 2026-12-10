@@ -1,0 +1,6 @@
+Quarter,Estimated Income,Estimated Expenses,Net Income,Estimated Tax (15.3% SE tax + income tax bracket),Notes
+Q1,0,0,0,0,Start of year — adjust as income becomes known
+Q2,0,0,0,0,Use Q1 actuals if available
+Q3,0,0,0,0,Use Q2 actuals if available
+Q4,0,0,0,0,Use Q3 actuals if available
+Full Year,Total,Total,Total,Total,Sum of quarters above
